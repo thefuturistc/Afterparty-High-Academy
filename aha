@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Afterparty High Academy</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ 
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      color: #222;
+      text-align: center;
+    }
+
+    header {
+      background: #000;
+      padding: 20px;
+    }
+
+    header img {
+      max-width: 300px;
+      height: auto;
+    }
+
+    .hero {
+      padding: 40px 20px;
+      background: white;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      color: #c40000;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    .enroll {
+      margin: 50px auto;
+      padding: 30px;
+      background: #fff;
+      max-width: 400px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .enroll h2 {
+      color: #000;
+      margin-bottom: 20px;
+    }
+
+    input[type="email"] {
+      width: 90%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 1rem;
+    }
+
+    button {
+      padding: 12px 25px;
+      background: #c40000;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #a00000;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding: 15px;
+      background: #000;
+      color: white;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <img src="logo.png" alt="Afterparty High Academy Logo">
+  </header>
+
+  <section class="hero">
+    <h1>Welcome to Afterparty High Academy</h1>
+    <p>
+      Where energy meets education. A place to learn, grow, and celebrate your future.
+    </p>
+  </section>
+
+  <section class="enroll">
+    <h2>Enroll Here</h2>
+    <form>
+      <input type="email" placeholder="Enter your email" required>
+      <br>
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <footer>
+    © 2026 Afterparty High Academy
+  </footer>
+
+</body>
+</html>
